@@ -1,2 +1,31 @@
-# Bakery-Shop-Java
-A Java console-based bakery ordering application.
+# Bakery Shop – Java
+
+A beginner-friendly Java console application for managing bakery orders.
+
+## Features
+- Displays a bakery menu.
+- Accepts customer orders.
+- Checks product availability.
+- Accepts order quantities.
+- Validates invalid quantities.
+- Allows customers to place multiple orders.
+
+## Concepts Used
+- Java arrays
+- Methods
+- For loops
+- Do-while loops
+- If-else statements
+- Boolean variables
+- Scanner for user input
+
+## How to Run
+
+1. Compile the program:
+   `javac BakeryShop.java`
+
+2. Run the program:
+   `java BakeryShop`
+
+## Language
+Java
