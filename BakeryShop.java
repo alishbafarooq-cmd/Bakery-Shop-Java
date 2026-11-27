@@ -1,15 +1,18 @@
 import java.util.Scanner;
 public class BakeryShop {
  String [] arr  = {"Coffee", "latte" , "matcha", "Bun" , "croissant" };
+ int [] prices = {500 , 650 , 700 , 200 , 350 };
     
  public void displayMenu() {
         for (int i=0;i<arr.length;i++)
-        System.out.println(arr[i]);
-    }
+            System.out.println(arr[i] + " " + prices[i]);
+        }
+    
 
    void takeOrder(){ 
      Scanner c = new Scanner(System.in);
      String again;
+     int totalBill = 0;
      do {
      System.out.println("place order");
      String x = c.nextLine();
@@ -28,7 +31,8 @@ public class BakeryShop {
        {
          found=true;
             System.out.println("available "+x);
-            System.out.println(" your order is"+ x +"quantity" + z);
+            System.out.println(" your order is", ""+ x +" ","quantity" ," "+ z + " total: " + (z * prices[i]));
+            totalBill += z * prices[i];
          break;}  
         }
 
@@ -40,8 +44,7 @@ public class BakeryShop {
          again = c.nextLine();
         }
         while (again.equals("yes")); 
-        
-        
+        System.out.println("Your final bill is: " + totalBill);
     }
     public static void main(String[] args) {  
       System.out.println("well come to BakeryShop");
