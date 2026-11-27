@@ -3,12 +3,13 @@
 A beginner-friendly Java console application for managing bakery orders.
 
 ## Features
-- Displays a bakery menu.
+- Displays a bakery menu with corresponding prices.
 - Accepts customer orders.
 - Checks product availability.
 - Accepts order quantities.
 - Validates invalid quantities.
 - Allows customers to place multiple orders.
+- displays net bill 
 
 ## Concepts Used
 - Java arrays
