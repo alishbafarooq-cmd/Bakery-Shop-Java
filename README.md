@@ -9,6 +9,7 @@ A beginner-friendly Java console application for managing bakery orders.
 - Accepts order quantities.
 - Validates invalid quantities.
 - Allows customers to place multiple orders.
+- Individual order totals
 - displays net bill 
 
 ## Concepts Used
